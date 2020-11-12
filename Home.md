@@ -1,4 +1,5 @@
 Welcome to the Planejar uma missão lunar usando pandas de Python wiki!
+![A caminho da Lua](https://cdn.cinepop.com.br/2020/06/a-caminho-da-lua-2.jpg)
 
 Explore o espaço com o Python e o Visual Studio Code; inspirado pelo filme da Netflix "A Caminho da Lua"
 
